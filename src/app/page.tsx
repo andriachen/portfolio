@@ -152,35 +152,35 @@ export default function Home() {
       <section className="py-24 px-6">
         <div className="max-w-3xl mx-auto">
           
-          <h2 className="text-3xl font-bold mb-12 text-center">Experience</h2>
+          <h2 className="text-3xl font-bold text-zinc-900 mb-12 text-center">Experience</h2>
           
           {/* Timeline-style experience list */}
           <div className="space-y-8">
             
             <div className="border-l-2 border-emerald-500 pl-6">
-              <p className="text-emerald-400 text-sm font-medium">Current</p>
-              <h3 className="text-xl font-semibold">Feature Engineering Lead</h3>
-              <p className="text-zinc-400">SymSense AI</p>
-              <p className="text-zinc-500 mt-2 text-sm">
+              <p className="text-emerald-400 text-sm text-zinc-900 font-medium">Current</p>
+              <h3 className="text-xl text-zinc-900 font-semibold">Feature Engineering Lead</h3>
+              <p className="text-zinc-900">SymSense AI</p>
+              <p className="text-zinc-900 mt-2 text-sm">
                 Leading feature engineering for autoimmune disease detection using ensemble methods, 
                 multi-label classification, and time series modeling on healthcare datasets.
               </p>
             </div>
 
-            <div className="border-l-2 border-zinc-700 pl-6">
-              <p className="text-zinc-500 text-sm font-medium">2024</p>
-              <h3 className="text-xl font-semibold">AI/ML Fellow</h3>
-              <p className="text-zinc-400">MIT</p>
-              <p className="text-zinc-500 mt-2 text-sm">
+            <div className="border-l-2 border-zinc-900 pl-6">
+              <p className="text-zinc-900 text-sm font-medium">2024</p>
+              <h3 className="text-xl text-zinc-900 font-semibold">AI/ML Fellow</h3>
+              <p className="text-zinc-900">MIT</p>
+              <p className="text-zinc-900 mt-2 text-sm">
                 Fellowship focused on artificial intelligence and machine learning applications.
               </p>
             </div>
 
-            <div className="border-l-2 border-zinc-700 pl-6">
-              <p className="text-zinc-500 text-sm font-medium">Research</p>
-              <h3 className="text-xl font-semibold">Clinical Research</h3>
-              <p className="text-zinc-400">NYU Grossman • SUNY Downstate</p>
-              <p className="text-zinc-500 mt-2 text-sm">
+            <div className="border-l-2 border-zinc-900 pl-6">
+              <p className="text-zinc-900 text-sm font-medium">Research</p>
+              <h3 className="text-xl text-zinc-900 font-semibold">Clinical Research</h3>
+              <p className="text-zinc-900">NYU Grossman • SUNY Downstate</p>
+              <p className="text-zinc-900 mt-2 text-sm">
                 Research experience spanning oncology, neurology, and metabolic pathways.
               </p>
             </div>
@@ -200,19 +200,19 @@ export default function Home() {
             <div className="text-center p-6">
               <div className="text-4xl mb-4">🎓</div>
               <h3 className="font-semibold mb-2">Chinese Student Association</h3>
-              <p className="text-zinc-400 text-sm">Mentor at Tufts University</p>
+              <p className="text-zinc-900 text-sm">Mentor at Tufts University</p>
             </div>
 
             <div className="text-center p-6">
               <div className="text-4xl mb-4">🧩</div>
               <h3 className="font-semibold mb-2">Rebels Connect</h3>
-              <p className="text-zinc-400 text-sm">Former President • Autism Advocacy</p>
+              <p className="text-zinc-900 text-sm">Former President • Autism Advocacy</p>
             </div>
 
             <div className="text-center p-6">
               <div className="text-4xl mb-4">🔬</div>
               <h3 className="font-semibold mb-2">Brain Exercise Initiative</h3>
-              <p className="text-zinc-400 text-sm">STEM Program Volunteer</p>
+              <p className="text-zinc-900 text-sm">STEM Program Volunteer</p>
             </div>
 
           </div>
